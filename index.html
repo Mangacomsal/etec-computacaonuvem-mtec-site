@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CloudTech | Computação em Nuvem</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>CloudTech</h1>
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#conceito">Conceito</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <h2>O futuro está na nuvem</h2>
+            <p>
+                Descubra como a computação em nuvem transforma
+                a maneira como utilizamos a tecnologia.
+            </p>
+            <a href="#conceito" class="botao">Saiba mais</a>
+        </section>
+
+        <section id="conceito" class="conteudo">
+            <h2>O que é computação em nuvem?</h2>
+            <p>
+                É a utilização de servidores pela internet para
+                armazenar arquivos, executar programas e acessar
+                serviços sem depender exclusivamente do computador local.
+            </p>
+        </section>
+
+        <section id="servicos" class="conteudo">
+            <h2>Modelos de serviços</h2>
+
+            <div class="cards">
+                <article class="card">
+                    <h3>IaaS</h3>
+                    <p>Oferece infraestrutura virtual, como servidores e armazenamento.</p>
+                </article>
+
+                <article class="card">
+                    <h3>PaaS</h3>
+                    <p>Oferece uma plataforma para desenvolver e publicar aplicações.</p>
+                </article>
+
+                <article class="card">
+                    <h3>SaaS</h3>
+                    <p>Disponibiliza programas prontos pela internet.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contato" class="conteudo">
+            <h2>Entre em contato</h2>
+
+            <form id="formulario">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" placeholder="Seu nome">
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" placeholder="seuemail@exemplo.com">
+
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" placeholder="Digite sua mensagem"></textarea>
+
+                <button type="submit">Enviar mensagem</button>
+
+                <p id="resultado"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>CloudTech - Projeto acadêmico ETEC | 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
